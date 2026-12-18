@@ -1,0 +1,2 @@
+/Users/manucerqueira/Unity/VRS_Project/VR_ICUroom/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt
+/Users/manucerqueira/Unity/VRS_Project/VR_ICUroom/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt
