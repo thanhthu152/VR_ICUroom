@@ -5216,7 +5216,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &167215758
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7695,6 +7695,7 @@ GameObject:
   - component: {fileID: 257359581}
   - component: {fileID: 257359583}
   - component: {fileID: 257359582}
+  - component: {fileID: 257359584}
   m_Layer: 5
   m_Name: Txt_Nav_Settings
   m_TagString: Untagged
@@ -7821,6 +7822,62 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 257359580}
   m_CullTransparentMesh: 1
+--- !u!114 &257359584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257359580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 257359582}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 167215757}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!1 &262744585
 GameObject:
   m_ObjectHideFlags: 0
@@ -15411,6 +15468,7 @@ GameObject:
   - component: {fileID: 900432631}
   - component: {fileID: 900432634}
   - component: {fileID: 900432635}
+  - component: {fileID: 900432636}
   m_Layer: 5
   m_Name: Ventilator_screen
   m_TagString: Untagged
@@ -15552,6 +15610,40 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RaycastTriggerInteraction: 1
+--- !u!114 &900432636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900432629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6817003c7f87e344bb8688c367abde9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OxygenAdjustAction
+  scenario: {fileID: 1439162328}
+  scenarioManager: {fileID: 0}
+  patient: {fileID: 0}
+  alarmValues: 2
+  normalValues: 0
+  settingsPanel: {fileID: 0}
+  plusButton: {fileID: 0}
+  minusButton: {fileID: 0}
+  valueText: {fileID: 0}
+  hintText: {fileID: 0}
+  bar: {fileID: 0}
+  marker: {fileID: 0}
+  startValue: 40
+  minValue: 21
+  maxValue: 100
+  step: 5
+  targetMin: 50
+  targetMax: 70
+  holdSeconds: 3
+  hintDefault: Keep O2 in the green zone!!
+  hintHold: Hold it there... {0}
+  hintTooHigh: Too much O2!
 --- !u!1 &911544445
 GameObject:
   m_ObjectHideFlags: 0
@@ -20494,7 +20586,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControllerScenarioButtons
   buttonA: {fileID: 879727982}
-  buttonB: {fileID: 0}
+  buttonB: {fileID: 1439162328}
   buttonX: {fileID: 0}
   valuesA: 1
   valuesB: 2
@@ -22673,6 +22765,76 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1436577630}
   m_CullTransparentMesh: 1
+--- !u!1 &1439162327
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1439162329}
+  - component: {fileID: 1439162328}
+  m_Layer: 0
+  m_Name: Scenario2_LowVolume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1439162328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439162327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e273baf17b25c4ba088eedc2e0cf4b18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AlarmScenario
+  scenarioName: Low exhaled volume
+  instruction: Open Settings and adjust O2 levels
+  requiredActions: 1
+  timeLimit: 30
+  warningsBeforeDeath: 1
+  startKey: 2
+  stopWithKey0: 1
+  startOnPlay: 0
+  startDelay: 10
+  scenarioManager: {fileID: 1407152552}
+  alarmValues: 2
+  normalValues: 0
+  feedback: {fileID: 0}
+  alarmSound: {fileID: 507937047}
+  onAlarmStart:
+    m_PersistentCalls:
+      m_Calls: []
+  onActionProgress:
+    m_PersistentCalls:
+      m_Calls: []
+  onResolved:
+    m_PersistentCalls:
+      m_Calls: []
+  onPatientDied:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!4 &1439162329
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439162327}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.86119, y: 1.23608, z: 2.34247}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1455186697
 GameObject:
   m_ObjectHideFlags: 0
@@ -31208,6 +31370,7 @@ SceneRoots:
   - {fileID: 1408370083}
   - {fileID: 1241885504}
   - {fileID: 879727981}
+  - {fileID: 1439162329}
   - {fileID: 1515036221}
   - {fileID: 2061990225}
   - {fileID: 268335789}
